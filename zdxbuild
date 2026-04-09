@@ -1,0 +1,13 @@
+#!/bin/bash
+
+# Test build script that simulates zdxbuild behavior
+# Used for testing custom build command execution and exit code handling
+
+# Print to stdout
+echo "zdxbuild: Building project..."
+
+# Print to stderr
+echo "zdxbuild: Warning - test build" >&2
+
+# Return exit code 8 (common z/OS build warning/error code)
+exit 8
